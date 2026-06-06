@@ -648,7 +648,7 @@
 
 /* Define to 1 if you have the declaration of `VM_LAPTOP_MODE', and to 0 if
    you don't. */
-#define HAVE_DECL_VM_LAPTOP_MODE 1
+/* #undef HAVE_DECL_VM_LAPTOP_MODE */
 
 /* Define to 1 if you have the declaration of `VM_LEGACY_VA_LAYOUT', and to 0
    if you don't. */
